@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Home decoration product photo coming soon">
+  <rect width="800" height="600" fill="#f3f0e8"/>
+  <path d="M300 160h200l-25 95 80 220H245l80-220-25-95Z" fill="none" stroke="#14243a" stroke-width="22" stroke-linejoin="round"/>
+  <path d="M400 160v-60m0 45c-55-16-85-52-85-85m85 85c55-16 85-52 85-85" fill="none" stroke="#c6a15b" stroke-width="18" stroke-linecap="round"/>
+  <text x="400" y="555" text-anchor="middle" fill="#14243a" font-family="Arial,sans-serif" font-size="28">Home decor photo coming soon</text>
+</svg>

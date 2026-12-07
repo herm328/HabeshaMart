@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Furniture product photo coming soon">
+  <rect width="800" height="600" fill="#f3f0e8"/>
+  <g fill="none" stroke="#14243a" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M205 285h390v125H205zM250 410v95m300-95v95M235 285v-62h330v62"/>
+    <path d="M265 320h270M265 365h270" stroke="#c6a15b"/>
+  </g>
+  <text x="400" y="555" text-anchor="middle" fill="#14243a" font-family="Arial,sans-serif" font-size="28">Furniture photo coming soon</text>
+</svg>
